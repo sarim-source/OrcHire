@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/privacy-policy",
+      "destination": "https://orchire-privacy-policy.figma.site",
+      "permanent": true
+    }
+  ]
+}
